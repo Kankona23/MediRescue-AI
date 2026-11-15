@@ -1,0 +1,35 @@
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/venv/
+**/.venv/
+
+# Environment secrets
+**/.env
+**/.env.*
+!.env.example
+
+# React
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Database backups
+*.sql
+*.dump
+*.backup
+
+# Sensitive files
+*.pem
+*.key
+*.log
+
+
+# Expo local files
+**/.expo/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
