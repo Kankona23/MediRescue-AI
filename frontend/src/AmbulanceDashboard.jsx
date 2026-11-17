@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-
-const API_BASE = "http://127.0.0.1:8000";
+import API_BASE from "./config";
 
 const DEMO_AMBULANCE_ID =
   "3fc8ae8d-27d8-4cd6-b5dc-1dd6bac363b4";

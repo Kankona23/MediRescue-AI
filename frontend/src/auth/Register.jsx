@@ -1,6 +1,5 @@
 import React, { useState } from "react";
-
-const API_URL = "http://127.0.0.1:8000";
+import API_BASE from "../config";
 
 export default function Register({
   onRegister,
@@ -55,7 +54,7 @@ export default function Register({
     try {
       setLoading(true);
 
-      const response = await fetch(`${API_URL}/auth/register`, {
+      const response = await fetch(`${API_BASE}/auth/register`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

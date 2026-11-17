@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from "react";
-
-const API_BASE_URL = "http://127.0.0.1:8000";
+import API_BASE from "../config";
 
 export default function EmergencyContacts() {
   const [contacts, setContacts] = useState([]);
@@ -22,7 +21,7 @@ export default function EmergencyContacts() {
       setError("");
 
       const response = await fetch(
-        `${API_BASE_URL}/emergency-contacts`
+        `${API_BASE}/emergency-contacts`
       );
 
       const data = await response.json();
@@ -69,7 +68,7 @@ export default function EmergencyContacts() {
       setSaving(true);
 
       const response = await fetch(
-        `${API_BASE_URL}/emergency-contacts`,
+        `${API_BASE}/emergency-contacts`,
         {
           method: "POST",
           headers: {
@@ -118,7 +117,7 @@ export default function EmergencyContacts() {
 
     try {
       const response = await fetch(
-        `${API_BASE_URL}/emergency-contacts/${contactId}`,
+        `${API_BASE}/emergency-contacts/${contactId}`,
         {
           method: "DELETE",
         }
